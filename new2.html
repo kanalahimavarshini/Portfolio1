@@ -66,14 +66,68 @@
     }
 
     /* RIGHT SIDE */
-    .right {
-      width: 50%;
+   .right {
+            width: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #f7f7f7;
+        }
+
+        .photo-box {
+            width: 70%;
+            height: 80%;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+        }
+
+        .photo-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    </style>
+  </style>
+  
+<meta charset="UTF-8">
+  <title>Right Side Yellow Menu</title>
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: #eaeaea;
+      font-family: Arial, sans-serif;
     }
 
-    .right img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
+    /* Right vertical menu */
+    .right-menu {
+      position: fixed;
+      top: 50%;
+      right: 30px;
+      transform: translateY(-50%);
+      background: #f5b400;
+      padding: 15px 10px;
+      border-radius: 30px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    }
+
+    .right-menu a {
+      color: #000;
+      font-size: 18px;
+      text-align: center;
+      transition: 0.3s ease;
+    }
+
+    .right-menu a:hover {
+      color: #fff;
+      transform: scale(1.2);
     }
   </style>
 </head>
@@ -96,10 +150,17 @@
 
     <!-- RIGHT HALF -->
     <div class="right">
-      <!-- Replace image.jpg with your image -->
-      <img src="image.jpg" alt="Profile">
-    </div>
-
+            <div class="photo-box">
+                <img src="image.JPG" alt="Profile">
+            </div>
+        </div>
+        <div class="right-menu">
+    <a href="#"><i class="fa-solid fa-house"></i></a>
+    <a href="#"><i class="fa-solid fa-user"></i></a>
+    <a href="#"><i class="fa-solid fa-file"></i></a>
+    <a href="#"><i class="fa-solid fa-image"></i></a>
+    <a href="#"><i class="fa-solid fa-envelope"></i></a>
+  </div>
   </section>
 
 </body>
